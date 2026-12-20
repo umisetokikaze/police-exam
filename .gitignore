@@ -1,0 +1,4 @@
+node_modules/
+home[0-9]*.png
+*.zip
+.env*
